@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #7b9cff, #766cff);
+}
+
+.container {
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  padding: 40px;
+}
+
+.todo-app {
+  width: 450px;
+}
+
+.input-area {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.input-area input {
+  width: 75%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+  font-size: 16px;
+}
+
+.input-area button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  background: #7b5cff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.input-area button:hover {
+  background: #6548e0;
+}
+
+#taskList {
+  margin-top: 35px;
+  list-style: none;
+}
+
+#taskList li {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
