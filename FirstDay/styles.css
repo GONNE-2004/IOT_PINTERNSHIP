@@ -1,0 +1,22 @@
+* {
+  font-family: "Jost", sans-serif;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  box-sizing: boarder-box;
+}
+.header {
+  width: 100%;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+}
+.nav ul li {
+  margin: 20px;
+}
+.nav-icon {
+  display: flex;
+  justify-content: space-between;
+}
+
